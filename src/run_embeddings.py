@@ -1,3 +1,4 @@
+
 from pathlib import Path
 
 import numpy as np
@@ -7,75 +8,154 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
-from data import load_train, load_test, get_folds
-from evaluate import evaluate  
+from data import load_train, load_test
+from evaluate import evaluate
+
 
 MODELS = {
-    "e5": ("intfloat/multilingual-e5-base", "query: "),
-    "bertimbau": ("neuralmind/bert-base-portuguese-cased", ""),
+    "serafim_100m": {
+        "hf_id": "PORTULAN/serafim-100m-portuguese-pt-sentence-encoder",
+        "batch_size": 32,
+    },
+    "serafim_335m": {
+        "hf_id": "PORTULAN/serafim-335m-portuguese-pt-sentence-encoder",
+        "batch_size": 16,
+    },
+    "serafim_900m": {
+        "hf_id": "PORTULAN/serafim-900m-portuguese-pt-sentence-encoder",
+        "batch_size": 8,
+    },
 }
-VARIANTS = ["pergunta", "tema_pergunta", "resposta", "pergunta_resposta", "tema_pergunta_resposta"]
+
+VARIANTS = [
+    "pergunta",
+    "tema_pergunta",
+    "resposta",
+    "pergunta_resposta",
+    "tema_pergunta_resposta",
+]
+
 C_VALUES = [0.001, 0.01, 0.1]
 
-tr, te = load_train(), load_test()
-df_all = pd.concat([tr, te], ignore_index=True)
-y = tr["label"].to_numpy()
-folds = get_folds(tr)
+Path("embeddings").mkdir(parents=True, exist_ok=True)
+Path("results").mkdir(parents=True, exist_ok=True)
+
+data = {
+    "treino": load_train(),
+    "teste" :load_test()
+}
+
+
+y = data["treino"]["label"].to_numpy()
+yTeste = data["teste"]["label"].to_numpy()
+X = {}
+
 
 rows, preds = [], []
-for model_name, (hf_id, prefix) in MODELS.items():
+
+for model_name, config in MODELS.items():
+
+    print(f"\n{'=' * 60}")
+    print(f"MODEL: {model_name}")
+    print(f"{'=' * 60}")
+
     encoder = None
+
     for variant in VARIANTS:
-        # texto de entrada
-        p = df_all["pergunta"].astype(str)
-        r = df_all["resposta"].astype(str)
-        t = df_all["tema"].astype(str)
-        
-        texts = {
-            "pergunta": p,
-            "tema_pergunta": t + " " + p,
-            "resposta": r,
-            "pergunta_resposta": p + " " + r,
-            "tema_pergunta_resposta": t + " " + p + " " + r,
-        }[variant]
 
-        
-        path = Path("embeddings") / f"{model_name}_{variant}.npy"
-        if path.exists():
-            emb = np.load(path)
-        else:
-            if encoder is None:
-                encoder = SentenceTransformer(hf_id)
-            emb = encoder.encode([prefix + t for t in texts], batch_size=32, show_progress_bar=True)
-            np.save(path, emb)
-        X = emb[: len(tr)]
+        # Build input text (train and test):
+        for d in data:
+            p = data[d]["pergunta"].astype(str)
+            r = data[d]["resposta"].astype(str)
+            t = data[d]["tema"].astype(str)
 
+            texts = {
+                "pergunta": p,
+                "tema_pergunta": t + " " + p,
+                "resposta": r,
+                "pergunta_resposta": p + " " + r,
+                "tema_pergunta_resposta": t + " " + p + " " + r,
+            }[variant]
+
+            # Embedding cache
+            path = Path("embeddings") / f"{model_name}_{variant}_{d}.npy"
+
+            if path.exists():
+                print(f"\nLoading cached embeddings: {path}")
+                emb = np.load(path)
+
+            else:
+                if encoder is None:
+                    print(f"\nLoading model: {config['hf_id']}")
+                    encoder = SentenceTransformer(config["hf_id"])
+
+                print(f"Generating embeddings: {variant}")
+
+                emb = encoder.encode(
+                    texts.tolist(),
+                    batch_size=config["batch_size"],
+                    show_progress_bar=True,
+                    convert_to_numpy=True,
+                )
+
+                np.save(path, emb)
+
+            X[d] = emb[:len(data[d])] 
+
+        # Classification experiments
         for C in C_VALUES:
-            for fold, (tr_idx, va_idx) in enumerate(folds):
-                clf = make_pipeline(StandardScaler(), LogisticRegression(C=C, max_iter=2000))
-                clf.fit(X[tr_idx], y[tr_idx])
-                y_pred = clf.predict(X[va_idx])
-                m = evaluate(y[va_idx], y_pred, labels=[0, 1])
+
+                clf = make_pipeline(
+                    StandardScaler(),
+                    LogisticRegression(C=C, max_iter=2000),
+                )
+
+                clf.fit(X["treino"], y)
+
+                y_pred = clf.predict(X["teste"])
+
+                m = evaluate(
+                    yTeste,
+                    y_pred,
+                    labels=[0, 1],
+                )
 
                 rows.append({
                     "modelo": model_name,
                     "representacao": "embedding",
                     "classificador": "logreg",
                     "input_variant": variant,
-                    "fold": fold,
                     "accuracy": m["accuracy"],
                     "macro_f1": m["macro_f1"],
                     "hiperparametros": f"C={C}",
                 })
-                for i, yt, yp in zip(va_idx, y[va_idx], y_pred):
-                    preds.append({"modelo": model_name, "input_variant": variant,
-                                  "hiperparametros": f"C={C}", "fold": fold,
-                                  "idx": int(i), "y_true": int(yt), "y_pred": int(yp)})
 
+                preds.append({
+                    "modelo": model_name,
+                    "input_variant": variant,
+                    "hiperparametros": f"C={C}",
+                    "y_true": yTeste,
+                    "y_pred": y_pred,
+                    })
+
+# Save results
 res = pd.DataFrame(rows)
 res.to_csv("results/embeddings_cv.csv", index=False)
-pd.DataFrame(preds).to_csv("results/embeddings_cv_predictions.csv", index=False)
 
-summary = (res.groupby(["modelo", "input_variant", "hiperparametros"])[["accuracy", "macro_f1"]]
-              .agg(["mean", "std"]).round(3))
+pred_df = pd.DataFrame(preds)
+pred_df.to_csv(
+    "results/embeddings_cv_predictions.csv",
+    index=False,
+)
+
+# Summary
+summary = (
+    res.groupby(
+        ["modelo", "input_variant", "hiperparametros"]
+    )[["accuracy", "macro_f1"]]
+    .agg(["mean", "std"])
+    .round(3)
+)
+
+print("\nFINAL RESULTS")
 print(summary)

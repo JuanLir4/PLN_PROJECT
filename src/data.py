@@ -25,6 +25,6 @@ def load_test():
 
 #creating folds to cross validation:
 #divided by autor to prevent overfitting
-def get_folds(df, n_splits=5):
-    sgkf = StratifiedGroupKFold(n_splits=n_splits, shuffle=True, random_state=SEED)
-    return list(sgkf.split(df, df["label"], groups=df["autor"]))
+# def get_folds(df, n_splits=5):
+#     sgkf = StratifiedGroupKFold(n_splits=n_splits, shuffle=True, random_state=SEED)
+#     return list(sgkf.split(df, df["label"], groups=df["autor"]))
