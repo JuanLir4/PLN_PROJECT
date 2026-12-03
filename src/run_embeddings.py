@@ -3,10 +3,11 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from sentence_transformers import SentenceTransformer
 from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
+from sklearn.svm import LinearSVC
+from sentence_transformers import SentenceTransformer
 
 from data import load_train, load_test
 from evaluate import evaluate
@@ -104,10 +105,14 @@ for model_name, config in MODELS.items():
 
         # Classification experiments
         for C in C_VALUES:
-
+            classifiers = {
+                "logreg": LogisticRegression(C=C, max_iter=2000),
+                "linear_svm": LinearSVC(C=C, max_iter=2000, dual=False, random_state=42),
+            }
+            for classifier_name, classifier in classifiers.items():
                 clf = make_pipeline(
                     StandardScaler(),
-                    LogisticRegression(C=C, max_iter=2000),
+                    classifier,
                 )
 
                 clf.fit(X["treino"], y)
@@ -123,7 +128,7 @@ for model_name, config in MODELS.items():
                 rows.append({
                     "modelo": model_name,
                     "representacao": "embedding",
-                    "classificador": "logreg",
+                    "classificador": classifier_name,
                     "input_variant": variant,
                     "accuracy": m["accuracy"],
                     "macro_f1": m["macro_f1"],
@@ -132,6 +137,7 @@ for model_name, config in MODELS.items():
 
                 preds.append({
                     "modelo": model_name,
+                    "classificador": classifier_name,
                     "input_variant": variant,
                     "hiperparametros": f"C={C}",
                     "y_true": yTeste,
@@ -151,7 +157,7 @@ pred_df.to_csv(
 # Summary
 summary = (
     res.groupby(
-        ["modelo", "input_variant", "hiperparametros"]
+        ["modelo", "classificador", "input_variant", "hiperparametros"]
     )[["accuracy", "macro_f1"]]
     .agg(["mean", "std"])
     .round(3)
