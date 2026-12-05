@@ -28,7 +28,6 @@ LABELS = [0, 1]
 
 NGRAMS = [(1, 1), (1, 2), (1, 3)]
 MODELS = {
-    "Naive Bayes": (MultinomialNB(), {"clf__alpha": [0.1, 0.5, 1.0]}),
     "Logistic Regression": (LogisticRegression(max_iter=5000), {"clf__C": [0.1, 1, 10]}),
     "Linear SVM": (LinearSVC(), {"clf__C": [0.1, 1, 10]}),
 }
@@ -117,7 +116,6 @@ X_feat_teste = data["teste"].apply(extract_features, axis=1)
 
 HC_MODELS = {
     "Logistic Regression": make_pipeline(StandardScaler(), LogisticRegression(max_iter=5000)),
-    "Random Forest": RandomForestClassifier(n_estimators=200, random_state=42),
     "SVM": make_pipeline(StandardScaler(), SVC()),
 }
 

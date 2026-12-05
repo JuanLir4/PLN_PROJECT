@@ -1,0 +1,10 @@
+familia,modelo,classificador,input_variant,hiperparametros,accuracy_mean,accuracy_std,macro_f1_mean,macro_f1_std,label
+LLM,AMALIA,few-shot-k4,tema_pergunta_resposta,strategy=few-shot; k=4; seed=42,0.5,0.0,0.414,0.0,AMALIA [few-shot-k4; tema_pergunta_resposta]
+Handcrafted,Logistic Regression,Logistic Regression,features,default,0.512,0.0,0.507,0.0,Logistic Regression [Logistic Regression; features]
+Handcrafted,SVM,SVM,features,default,0.547,0.0,0.518,0.0,SVM [SVM; features]
+LLM,Qwen2.5-1.5B-Instruct,zero-shot,pergunta,strategy=zero-shot; train_examples=0; backend=Ollama; model=qwen2.5:1.5b,0.547,0.0,0.539,0.0,Qwen2.5-1.5B-Instruct [zero-shot; pergunta]
+Embeddings,serafim_335m,linear_svm,pergunta,C=0.1,0.651,0.0,0.651,0.0,serafim_335m [linear_svm; pergunta]
+Embeddings,serafim_900m,linear_svm,pergunta,C=0.001,0.663,0.0,0.661,0.0,serafim_900m [linear_svm; pergunta]
+Embeddings,serafim_100m,linear_svm,tema_pergunta_resposta,C=0.1,0.709,0.0,0.707,0.0,serafim_100m [linear_svm; tema_pergunta_resposta]
+TF-IDF,Linear SVM,Linear SVM,tema_pergunta,"{'clf__C': 1, 'tfidf__ngram_range': (1, 2)}",0.709,0.0,0.709,0.0,Linear SVM [Linear SVM; tema_pergunta]
+TF-IDF,Logistic Regression,Logistic Regression,tema_pergunta,"{'clf__C': 10, 'tfidf__ngram_range': (1, 2)}",0.721,0.0,0.72,0.0,Logistic Regression [Logistic Regression; tema_pergunta]

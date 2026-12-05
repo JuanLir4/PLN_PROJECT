@@ -1,4 +1,3 @@
 modelo,representacao,classificador,input_variant,accuracy,macro_f1,hiperparametros
 Logistic Regression,handcrafted,Logistic Regression,features,0.5116279069767442,0.5073649754500819,default
-Random Forest,handcrafted,Random Forest,features,0.5465116279069767,0.5449735449735449,default
 SVM,handcrafted,SVM,features,0.5465116279069767,0.5177570093457944,default

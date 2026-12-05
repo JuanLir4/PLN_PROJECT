@@ -3,16 +3,11 @@
 input_variant,modelo,,
 pergunta,Linear SVM,0.698,0.698
 pergunta,Logistic Regression,0.698,0.698
-pergunta,Naive Bayes,0.721,0.721
 pergunta_resposta,Linear SVM,0.674,0.674
 pergunta_resposta,Logistic Regression,0.674,0.674
-pergunta_resposta,Naive Bayes,0.686,0.686
 resposta,Linear SVM,0.523,0.479
 resposta,Logistic Regression,0.523,0.479
-resposta,Naive Bayes,0.547,0.518
 tema_pergunta,Linear SVM,0.709,0.709
 tema_pergunta,Logistic Regression,0.721,0.72
-tema_pergunta,Naive Bayes,0.744,0.744
 tema_pergunta_resposta,Linear SVM,0.628,0.628
 tema_pergunta_resposta,Logistic Regression,0.628,0.628
-tema_pergunta_resposta,Naive Bayes,0.686,0.685
