@@ -1,0 +1,11 @@
+modelo,classificador,input_variant,accuracy,macro_f1,time_seconds,invalid_predictions
+Qwen2.5-1.5B-Instruct,few-shot,pergunta,0.4884,0.3281,87.0398,0
+Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta,0.4884,0.3281,104.5094,0
+Qwen2.5-1.5B-Instruct,few-shot,resposta,0.5116,0.4079,79.1378,0
+Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta,0.5233,0.3998,95.0216,0
+Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta,0.4651,0.3175,112.453,0
+Qwen2.5-1.5B-Instruct,zero-shot,pergunta,0.5465,0.539,81.7343,0
+Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta,0.5698,0.5366,101.2623,0
+Qwen2.5-1.5B-Instruct,zero-shot,resposta,0.4767,0.4436,74.126,0
+Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta,0.4884,0.4782,87.0754,0
+Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta,0.5814,0.5318,107.9969,0

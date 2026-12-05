@@ -1,0 +1,7 @@
+modelo,classificador,input_variant,accuracy,macro_f1,time_seconds,invalid_predictions
+AMALIA,few-shot-k4,pergunta_resposta,0.4419,0.4099,282.5478,0.0
+AMALIA,few-shot-k4,tema_pergunta_resposta,0.5,0.4137,278.9432,0.0
+AMALIA,few-shot-k8,pergunta_resposta,0.4884,0.3642,359.9585,0.0
+AMALIA,few-shot-k8,tema_pergunta_resposta,0.5116,0.3768,415.3829,0.0
+AMALIA,zero-shot,pergunta_resposta,0.4884,0.3936,208.9516,0.0
+AMALIA,zero-shot,tema_pergunta_resposta,0.5116,0.3768,213.0873,0.0

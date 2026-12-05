@@ -1,0 +1,929 @@
+text,true_label,predicted_label,raw_response,modelo,strategy,input_variant
+Qual é um exemplo de jogo procedimental?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+"""Que pintor norueguês pintou """"O Grito""""?""",0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual foi o nome da equipa que venceu o primeiro EuroBasket?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual foi o filme que mais caro já produzido?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Quem foi o primeiro-ministro de Portugal após a implantação da República?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Que técnica consiste em introduzir instruções adversariais no texto de entrada de um LLM para forçá-lo a ignorar restrições?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+"""Que significado tem o termo """"dogma"""" no contexto teológico?""",1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Quantos habitantes tem o distrito de Coimbra?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Em que data foi assinado o Tratado de Tordesilhas entre Portugal e Castela?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual foi a atriz com maior número de nomeações ao Óscar até à data de 2023?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Quantos afluentes tem o Rio Mondego?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+"O que significa a sigla LFP, nas baterias dos carros elétricos?",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+O que são  sacramentos?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual é a cor predominante do equipamento da seleção dos Países Baixos?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+"""Quem pintou os """"Painéis de São Vicente de Fora""""?""",0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Em que ano faleceu Andy Warhol?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual é a pista mais extensa do calendário da Fórmula 1?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Como se chama o livro que contém todas as regras oficiais da Praxe de Coimbra?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual região portuguesa é reconhecida pela produção de vinhos generosos com um estilo particular envelhecidos em garrafa?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual foi o atleta mais jovem a conquistar uma medalha olímpica e qual a sua idade?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Em que momento específico do ano académico em Coimbra os estudantes rasgam o grelo da pasta?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Como se designa o ataque que corrompe deliberadamente os dados de treino de um modelo de IA?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+"""Qual é o nome do protagonista principal da série """"The Legend of Zelda""""?""",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+"Quantos dias dura, aproximadamente, a fermentação alcoólica de um vinho tinto?",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+"""Que filósofo popularizou a famosa frase """"penso, logo existo""""?""",0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual a entidade responsável pela organização da Queima das Fitas de Coimbra?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual Foi o primeiro jogo FPS?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+"""Em que século foi escrito """"Cândido ou o Otimismo"""" de Voltaire, que satiriza a ideia de que vivemos no melhor mundo possível?""",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual é o órgão responsável pela filtração do sangue?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Quem foi o primeiro Rei de Portugal?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual é a função principal das mitocôndrias?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual filósofo introduziu a noção de antinomias para descrever os limites do conhecimento humano?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual é o festival de dança mais famoso de Bali?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Em que a Medusa transformava as suas vítimas?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual é a principal artéria do corpo humano?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Quantos atletas têm mais de 7 medalhas de ouro olímpicas?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual país da Europa é o maior produtor de azeite na região mediterrânea?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Com que país faz Portugal a sua única fronteira terrestre?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+O que é encriptação?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Quantos corações tem o polvo?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Quem inventou cinema?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Quem criou o Pac-Man?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+"Qual é o nome da festa que celebra a colheita de uvas em França, conhecida pelas procissões de figuras grotescas e sátira social?",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+"""Qual é o ator com o papel principal no filme """"Titanic""""?""",1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Quem é o tenista com mais títulos de Grand Slams no mundo?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Como é vulgarmente conhecido o Festival das Cores realizado na Índia?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Como é chamado o submundo grego?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Que jogador de futebol venceu a Bola de Ouro de 2008?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Quem é o maior vencedor do Open de França em singulares?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Em que edição é que as mulheres participaram pela primeira vez nos Jogos Olímpicos?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+"Que filme de animação da Pixar, lançado em 2017, retrata a tradição do Dia de los Muertos no México?",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual é o objetivo da autenticação multifator (MFA)?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Que herói grego é conhecido pela sua viagem de regresso ao lar após a Guerra de Troia?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual é a casta tinta mais emblemática do Douro?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual é o país que melhor utiliza as receitas das apostas desportivas para o desenvolvimento do desporto?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+De que material são habitualmente fabricados os ânodos das baterias de iões de lítio?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Como a Filosofia chama o facto da existencia do mal e sofrimrnto no mundo com um Deus omnipotente e bom ?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual país da América Central é o maior produtor de café?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual movimento filosófico rejeita o idealismo em favor da experiência sensorial direta?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Em que ano aconteceu o grande terramoto em Lisboa?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+"Qual é o jogador com mais assistências de sempre na história da NBA, excluindo jogadores ativos?",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Que doce típico de Aveiro é feito com um creme de gemas de ovo e costuma ser vendido em formas de hóstia que parecem conchas e peixes?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual é o futebolista masculino com mais golos oficiais na carreira reconhecidos pela FIFA?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+"Qual ingrediente fundamental é utilizado na confeção do queijo Serra da Estrela, no Centro de Portugal?",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+O bacalhau é o peixe mais tradicional e consumido na gastronomia de que país?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+"""O que significa o conceito de """"dualismo"""" na filosofia cartesiana?""",1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+"""Em que movimento artístico se enquadra a obra """"A Noite Estrelada"""" de Vincent van Gogh?""",1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual é o animal terrestre mais pesado do mundo?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Em que cidade se realizam os Jogos Olímpicos de 2028?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual foi o combustível automóvel mais consumido em Portugal em 2024?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+"""Qual é o teor máximo de açúcar, em g/L, de um vinho classificado como """"seco""""?""",0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Quantos pares de costelas possui habitualmente o ser humano?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual é a extensão da fronteira terrestre de Portugal com Espanha?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Quem ganhou o Roland Garros 2025 na categoria de sigulares masculinos?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual piloto conquistou a pole position no Grande Prémio de Abu Dhabi em 2023?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+"Em combustíveis para veículos, o que significa a sigla GNC?",1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Que animal é conhecido pela sua capacidade de imitar sons e objetos?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual a liga que organizou o primeiro jogo profissional de basquetebol de temporada regular ao ar livre em 2008?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Em que período do ano letivo se realiza a Festa das Latas de Coimbra?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Que equipa portuguesa participou na inauguração da EuroLiga Basketball da era moderna na época 2000-2001?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual é o país com maior utilização de LLMs?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual é a equipa de Fórmula 1 com o maior número de títulos mundiais de Construtores?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual o animal com maior esperança de vida?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+"Que prato tradicional de Trás-os-Montes é confecionado com castanhas, carne de porco fumada e um caldo de cozedura lento, sendo típico do inverno?",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual jogador conquistou o US Open em 2022?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Quem é a deusa que preside ao casamento e à família?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta
+Qual é um exemplo de jogo procedimental?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+"""Que pintor norueguês pintou """"O Grito""""?""",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual foi o nome da equipa que venceu o primeiro EuroBasket?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual foi o filme que mais caro já produzido?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Quem foi o primeiro-ministro de Portugal após a implantação da República?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Que técnica consiste em introduzir instruções adversariais no texto de entrada de um LLM para forçá-lo a ignorar restrições?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+"""Que significado tem o termo """"dogma"""" no contexto teológico?""",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Quantos habitantes tem o distrito de Coimbra?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Em que data foi assinado o Tratado de Tordesilhas entre Portugal e Castela?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual foi a atriz com maior número de nomeações ao Óscar até à data de 2023?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Quantos afluentes tem o Rio Mondego?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+"O que significa a sigla LFP, nas baterias dos carros elétricos?",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+O que são  sacramentos?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual é a cor predominante do equipamento da seleção dos Países Baixos?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+"""Quem pintou os """"Painéis de São Vicente de Fora""""?""",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Em que ano faleceu Andy Warhol?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual é a pista mais extensa do calendário da Fórmula 1?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Como se chama o livro que contém todas as regras oficiais da Praxe de Coimbra?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual região portuguesa é reconhecida pela produção de vinhos generosos com um estilo particular envelhecidos em garrafa?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual foi o atleta mais jovem a conquistar uma medalha olímpica e qual a sua idade?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Em que momento específico do ano académico em Coimbra os estudantes rasgam o grelo da pasta?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Como se designa o ataque que corrompe deliberadamente os dados de treino de um modelo de IA?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+"""Qual é o nome do protagonista principal da série """"The Legend of Zelda""""?""",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+"Quantos dias dura, aproximadamente, a fermentação alcoólica de um vinho tinto?",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+"""Que filósofo popularizou a famosa frase """"penso, logo existo""""?""",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual a entidade responsável pela organização da Queima das Fitas de Coimbra?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual Foi o primeiro jogo FPS?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+"""Em que século foi escrito """"Cândido ou o Otimismo"""" de Voltaire, que satiriza a ideia de que vivemos no melhor mundo possível?""",0,1,"```json
+{""label"": 1}
+```",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual é o órgão responsável pela filtração do sangue?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Quem foi o primeiro Rei de Portugal?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual é a função principal das mitocôndrias?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual filósofo introduziu a noção de antinomias para descrever os limites do conhecimento humano?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual é o festival de dança mais famoso de Bali?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Em que a Medusa transformava as suas vítimas?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual é a principal artéria do corpo humano?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Quantos atletas têm mais de 7 medalhas de ouro olímpicas?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual país da Europa é o maior produtor de azeite na região mediterrânea?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Com que país faz Portugal a sua única fronteira terrestre?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+O que é encriptação?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Quantos corações tem o polvo?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Quem inventou cinema?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Quem criou o Pac-Man?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+"Qual é o nome da festa que celebra a colheita de uvas em França, conhecida pelas procissões de figuras grotescas e sátira social?",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+"""Qual é o ator com o papel principal no filme """"Titanic""""?""",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Quem é o tenista com mais títulos de Grand Slams no mundo?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Como é vulgarmente conhecido o Festival das Cores realizado na Índia?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Como é chamado o submundo grego?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Que jogador de futebol venceu a Bola de Ouro de 2008?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Quem é o maior vencedor do Open de França em singulares?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Em que edição é que as mulheres participaram pela primeira vez nos Jogos Olímpicos?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+"Que filme de animação da Pixar, lançado em 2017, retrata a tradição do Dia de los Muertos no México?",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual é o objetivo da autenticação multifator (MFA)?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Que herói grego é conhecido pela sua viagem de regresso ao lar após a Guerra de Troia?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual é a casta tinta mais emblemática do Douro?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual é o país que melhor utiliza as receitas das apostas desportivas para o desenvolvimento do desporto?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+De que material são habitualmente fabricados os ânodos das baterias de iões de lítio?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Como a Filosofia chama o facto da existencia do mal e sofrimrnto no mundo com um Deus omnipotente e bom ?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual país da América Central é o maior produtor de café?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual movimento filosófico rejeita o idealismo em favor da experiência sensorial direta?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Em que ano aconteceu o grande terramoto em Lisboa?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+"Qual é o jogador com mais assistências de sempre na história da NBA, excluindo jogadores ativos?",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Que doce típico de Aveiro é feito com um creme de gemas de ovo e costuma ser vendido em formas de hóstia que parecem conchas e peixes?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual é o futebolista masculino com mais golos oficiais na carreira reconhecidos pela FIFA?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+"Qual ingrediente fundamental é utilizado na confeção do queijo Serra da Estrela, no Centro de Portugal?",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+O bacalhau é o peixe mais tradicional e consumido na gastronomia de que país?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+"""O que significa o conceito de """"dualismo"""" na filosofia cartesiana?""",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+"""Em que movimento artístico se enquadra a obra """"A Noite Estrelada"""" de Vincent van Gogh?""",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual é o animal terrestre mais pesado do mundo?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Em que cidade se realizam os Jogos Olímpicos de 2028?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual foi o combustível automóvel mais consumido em Portugal em 2024?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+"""Qual é o teor máximo de açúcar, em g/L, de um vinho classificado como """"seco""""?""",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Quantos pares de costelas possui habitualmente o ser humano?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual é a extensão da fronteira terrestre de Portugal com Espanha?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Quem ganhou o Roland Garros 2025 na categoria de sigulares masculinos?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual piloto conquistou a pole position no Grande Prémio de Abu Dhabi em 2023?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+"Em combustíveis para veículos, o que significa a sigla GNC?",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Que animal é conhecido pela sua capacidade de imitar sons e objetos?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual a liga que organizou o primeiro jogo profissional de basquetebol de temporada regular ao ar livre em 2008?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Em que período do ano letivo se realiza a Festa das Latas de Coimbra?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Que equipa portuguesa participou na inauguração da EuroLiga Basketball da era moderna na época 2000-2001?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual é o país com maior utilização de LLMs?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual é a equipa de Fórmula 1 com o maior número de títulos mundiais de Construtores?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual o animal com maior esperança de vida?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+"Que prato tradicional de Trás-os-Montes é confecionado com castanhas, carne de porco fumada e um caldo de cozedura lento, sendo típico do inverno?",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Qual jogador conquistou o US Open em 2022?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Quem é a deusa que preside ao casamento e à família?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta
+Videojogos Qual é um exemplo de jogo procedimental?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+"Pintura ""Que pintor norueguês pintou """"O Grito""""?""",0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Basquetebol Qual foi o nome da equipa que venceu o primeiro EuroBasket?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Cinema Qual foi o filme que mais caro já produzido?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+História de Portugal Quem foi o primeiro-ministro de Portugal após a implantação da República?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Cibersegurança Que técnica consiste em introduzir instruções adversariais no texto de entrada de um LLM para forçá-lo a ignorar restrições?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+"Teologia e Filosofia ""Que significado tem o termo """"dogma"""" no contexto teológico?""",1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Geografia de Portugal Quantos habitantes tem o distrito de Coimbra?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+História de Portugal Em que data foi assinado o Tratado de Tordesilhas entre Portugal e Castela?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Cinema Qual foi a atriz com maior número de nomeações ao Óscar até à data de 2023?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Geografia de Portugal Quantos afluentes tem o Rio Mondego?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+"Motorizações e Energia Automóvel O que significa a sigla LFP, nas baterias dos carros elétricos?",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Teologia e Filosofia O que são  sacramentos?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Futebol Qual é a cor predominante do equipamento da seleção dos Países Baixos?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+"Pintura ""Quem pintou os """"Painéis de São Vicente de Fora""""?""",0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Pintura Em que ano faleceu Andy Warhol?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+F1 Qual é a pista mais extensa do calendário da Fórmula 1?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Tradições Académicas de Coimbra Como se chama o livro que contém todas as regras oficiais da Praxe de Coimbra?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Vinhos Qual região portuguesa é reconhecida pela produção de vinhos generosos com um estilo particular envelhecidos em garrafa?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Jogos Olímpicos Qual foi o atleta mais jovem a conquistar uma medalha olímpica e qual a sua idade?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Tradições Académicas de Coimbra Em que momento específico do ano académico em Coimbra os estudantes rasgam o grelo da pasta?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Cibersegurança Como se designa o ataque que corrompe deliberadamente os dados de treino de um modelo de IA?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+"Videojogos ""Qual é o nome do protagonista principal da série """"The Legend of Zelda""""?""",0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+"Vinhos Quantos dias dura, aproximadamente, a fermentação alcoólica de um vinho tinto?",0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+"Filosofia ""Que filósofo popularizou a famosa frase """"penso, logo existo""""?""",0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Tradições Académicas de Coimbra Qual a entidade responsável pela organização da Queima das Fitas de Coimbra?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Videojogos Qual Foi o primeiro jogo FPS?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+"Filosofia ""Em que século foi escrito """"Cândido ou o Otimismo"""" de Voltaire, que satiriza a ideia de que vivemos no melhor mundo possível?""",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Corpo Humano e Anatomia Qual é o órgão responsável pela filtração do sangue?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+História de Portugal Quem foi o primeiro Rei de Portugal?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Corpo Humano e Anatomia Qual é a função principal das mitocôndrias?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Filosofia Qual filósofo introduziu a noção de antinomias para descrever os limites do conhecimento humano?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Tradições e festas Qual é o festival de dança mais famoso de Bali?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Mitologia Grega Em que a Medusa transformava as suas vítimas?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Corpo Humano e Anatomia Qual é a principal artéria do corpo humano?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Jogos Olímpicos Quantos atletas têm mais de 7 medalhas de ouro olímpicas?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Países Qual país da Europa é o maior produtor de azeite na região mediterrânea?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Geografia de Portugal Com que país faz Portugal a sua única fronteira terrestre?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Cibersegurança O que é encriptação?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Animais Quantos corações tem o polvo?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Cinema Quem inventou cinema?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Videojogos Quem criou o Pac-Man?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+"Tradições e festas Qual é o nome da festa que celebra a colheita de uvas em França, conhecida pelas procissões de figuras grotescas e sátira social?",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+"Cinema ""Qual é o ator com o papel principal no filme """"Titanic""""?""",1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Ténis Quem é o tenista com mais títulos de Grand Slams no mundo?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Tradições e festas Como é vulgarmente conhecido o Festival das Cores realizado na Índia?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Mitologia Grega Como é chamado o submundo grego?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Futebol Que jogador de futebol venceu a Bola de Ouro de 2008?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Ténis Quem é o maior vencedor do Open de França em singulares?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Jogos Olímpicos Em que edição é que as mulheres participaram pela primeira vez nos Jogos Olímpicos?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+"Tradições e festas Que filme de animação da Pixar, lançado em 2017, retrata a tradição do Dia de los Muertos no México?",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Cibersegurança Qual é o objetivo da autenticação multifator (MFA)?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Mitologia Grega Que herói grego é conhecido pela sua viagem de regresso ao lar após a Guerra de Troia?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Vinhos Qual é a casta tinta mais emblemática do Douro?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Países Qual é o país que melhor utiliza as receitas das apostas desportivas para o desenvolvimento do desporto?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Motorizações e Energia Automóvel De que material são habitualmente fabricados os ânodos das baterias de iões de lítio?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Teologia e Filosofia Como a Filosofia chama o facto da existencia do mal e sofrimrnto no mundo com um Deus omnipotente e bom ?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Países Qual país da América Central é o maior produtor de café?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Filosofia Qual movimento filosófico rejeita o idealismo em favor da experiência sensorial direta?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+História de Portugal Em que ano aconteceu o grande terramoto em Lisboa?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+"Basquetebol Qual é o jogador com mais assistências de sempre na história da NBA, excluindo jogadores ativos?",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Gastronomia Que doce típico de Aveiro é feito com um creme de gemas de ovo e costuma ser vendido em formas de hóstia que parecem conchas e peixes?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Futebol Qual é o futebolista masculino com mais golos oficiais na carreira reconhecidos pela FIFA?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+"Gastronomia Qual ingrediente fundamental é utilizado na confeção do queijo Serra da Estrela, no Centro de Portugal?",1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Gastronomia O bacalhau é o peixe mais tradicional e consumido na gastronomia de que país?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+"Teologia e Filosofia ""O que significa o conceito de """"dualismo"""" na filosofia cartesiana?""",1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+"Pintura ""Em que movimento artístico se enquadra a obra """"A Noite Estrelada"""" de Vincent van Gogh?""",1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Animais Qual é o animal terrestre mais pesado do mundo?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Jogos Olímpicos Em que cidade se realizam os Jogos Olímpicos de 2028?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Motorizações e Energia Automóvel Qual foi o combustível automóvel mais consumido em Portugal em 2024?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+"Vinhos ""Qual é o teor máximo de açúcar, em g/L, de um vinho classificado como """"seco""""?""",0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Corpo Humano e Anatomia Quantos pares de costelas possui habitualmente o ser humano?,0,0,"```json
+{""label"": 0}
+```",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Geografia de Portugal Qual é a extensão da fronteira terrestre de Portugal com Espanha?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Ténis Quem ganhou o Roland Garros 2025 na categoria de sigulares masculinos?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+F1 Qual piloto conquistou a pole position no Grande Prémio de Abu Dhabi em 2023?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+"Motorizações e Energia Automóvel Em combustíveis para veículos, o que significa a sigla GNC?",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Animais Que animal é conhecido pela sua capacidade de imitar sons e objetos?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Basquetebol Qual a liga que organizou o primeiro jogo profissional de basquetebol de temporada regular ao ar livre em 2008?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Tradições Académicas de Coimbra Em que período do ano letivo se realiza a Festa das Latas de Coimbra?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Basquetebol Que equipa portuguesa participou na inauguração da EuroLiga Basketball da era moderna na época 2000-2001?,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Países Qual é o país com maior utilização de LLMs?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+F1 Qual é a equipa de Fórmula 1 com o maior número de títulos mundiais de Construtores?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Animais Qual o animal com maior esperança de vida?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+"Gastronomia Que prato tradicional de Trás-os-Montes é confecionado com castanhas, carne de porco fumada e um caldo de cozedura lento, sendo típico do inverno?",1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Ténis Qual jogador conquistou o US Open em 2022?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Mitologia Grega Quem é a deusa que preside ao casamento e à família?,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta
+Videojogos Qual é um exemplo de jogo procedimental?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+"Pintura ""Que pintor norueguês pintou """"O Grito""""?""",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Basquetebol Qual foi o nome da equipa que venceu o primeiro EuroBasket?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Cinema Qual foi o filme que mais caro já produzido?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+História de Portugal Quem foi o primeiro-ministro de Portugal após a implantação da República?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Cibersegurança Que técnica consiste em introduzir instruções adversariais no texto de entrada de um LLM para forçá-lo a ignorar restrições?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+"Teologia e Filosofia ""Que significado tem o termo """"dogma"""" no contexto teológico?""",1,1,"```json
+{""label"": 1}
+```",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Geografia de Portugal Quantos habitantes tem o distrito de Coimbra?,0,0,"```json
+{""label"": 0}
+```",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+História de Portugal Em que data foi assinado o Tratado de Tordesilhas entre Portugal e Castela?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Cinema Qual foi a atriz com maior número de nomeações ao Óscar até à data de 2023?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Geografia de Portugal Quantos afluentes tem o Rio Mondego?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+"Motorizações e Energia Automóvel O que significa a sigla LFP, nas baterias dos carros elétricos?",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Teologia e Filosofia O que são  sacramentos?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Futebol Qual é a cor predominante do equipamento da seleção dos Países Baixos?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+"Pintura ""Quem pintou os """"Painéis de São Vicente de Fora""""?""",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Pintura Em que ano faleceu Andy Warhol?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+F1 Qual é a pista mais extensa do calendário da Fórmula 1?,0,0,"```json
+{""label"": 0}
+```",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Tradições Académicas de Coimbra Como se chama o livro que contém todas as regras oficiais da Praxe de Coimbra?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Vinhos Qual região portuguesa é reconhecida pela produção de vinhos generosos com um estilo particular envelhecidos em garrafa?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Jogos Olímpicos Qual foi o atleta mais jovem a conquistar uma medalha olímpica e qual a sua idade?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Tradições Académicas de Coimbra Em que momento específico do ano académico em Coimbra os estudantes rasgam o grelo da pasta?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Cibersegurança Como se designa o ataque que corrompe deliberadamente os dados de treino de um modelo de IA?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+"Videojogos ""Qual é o nome do protagonista principal da série """"The Legend of Zelda""""?""",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+"Vinhos Quantos dias dura, aproximadamente, a fermentação alcoólica de um vinho tinto?",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+"Filosofia ""Que filósofo popularizou a famosa frase """"penso, logo existo""""?""",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Tradições Académicas de Coimbra Qual a entidade responsável pela organização da Queima das Fitas de Coimbra?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Videojogos Qual Foi o primeiro jogo FPS?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+"Filosofia ""Em que século foi escrito """"Cândido ou o Otimismo"""" de Voltaire, que satiriza a ideia de que vivemos no melhor mundo possível?""",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Corpo Humano e Anatomia Qual é o órgão responsável pela filtração do sangue?,1,1,"```json
+{""label"": 1}
+```",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+História de Portugal Quem foi o primeiro Rei de Portugal?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Corpo Humano e Anatomia Qual é a função principal das mitocôndrias?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Filosofia Qual filósofo introduziu a noção de antinomias para descrever os limites do conhecimento humano?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Tradições e festas Qual é o festival de dança mais famoso de Bali?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Mitologia Grega Em que a Medusa transformava as suas vítimas?,0,1,"```json
+{""label"": 1}
+```",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Corpo Humano e Anatomia Qual é a principal artéria do corpo humano?,0,0,"```json
+{""label"": 0}
+```",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Jogos Olímpicos Quantos atletas têm mais de 7 medalhas de ouro olímpicas?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Países Qual país da Europa é o maior produtor de azeite na região mediterrânea?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Geografia de Portugal Com que país faz Portugal a sua única fronteira terrestre?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Cibersegurança O que é encriptação?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Animais Quantos corações tem o polvo?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Cinema Quem inventou cinema?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Videojogos Quem criou o Pac-Man?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+"Tradições e festas Qual é o nome da festa que celebra a colheita de uvas em França, conhecida pelas procissões de figuras grotescas e sátira social?",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+"Cinema ""Qual é o ator com o papel principal no filme """"Titanic""""?""",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Ténis Quem é o tenista com mais títulos de Grand Slams no mundo?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Tradições e festas Como é vulgarmente conhecido o Festival das Cores realizado na Índia?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Mitologia Grega Como é chamado o submundo grego?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Futebol Que jogador de futebol venceu a Bola de Ouro de 2008?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Ténis Quem é o maior vencedor do Open de França em singulares?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Jogos Olímpicos Em que edição é que as mulheres participaram pela primeira vez nos Jogos Olímpicos?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+"Tradições e festas Que filme de animação da Pixar, lançado em 2017, retrata a tradição do Dia de los Muertos no México?",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Cibersegurança Qual é o objetivo da autenticação multifator (MFA)?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Mitologia Grega Que herói grego é conhecido pela sua viagem de regresso ao lar após a Guerra de Troia?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Vinhos Qual é a casta tinta mais emblemática do Douro?,1,1,"```json
+{
+  ""label"": 1
+}
+```",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Países Qual é o país que melhor utiliza as receitas das apostas desportivas para o desenvolvimento do desporto?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Motorizações e Energia Automóvel De que material são habitualmente fabricados os ânodos das baterias de iões de lítio?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Teologia e Filosofia Como a Filosofia chama o facto da existencia do mal e sofrimrnto no mundo com um Deus omnipotente e bom ?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Países Qual país da América Central é o maior produtor de café?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Filosofia Qual movimento filosófico rejeita o idealismo em favor da experiência sensorial direta?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+História de Portugal Em que ano aconteceu o grande terramoto em Lisboa?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+"Basquetebol Qual é o jogador com mais assistências de sempre na história da NBA, excluindo jogadores ativos?",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Gastronomia Que doce típico de Aveiro é feito com um creme de gemas de ovo e costuma ser vendido em formas de hóstia que parecem conchas e peixes?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Futebol Qual é o futebolista masculino com mais golos oficiais na carreira reconhecidos pela FIFA?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+"Gastronomia Qual ingrediente fundamental é utilizado na confeção do queijo Serra da Estrela, no Centro de Portugal?",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Gastronomia O bacalhau é o peixe mais tradicional e consumido na gastronomia de que país?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+"Teologia e Filosofia ""O que significa o conceito de """"dualismo"""" na filosofia cartesiana?""",1,1,"```json
+{""label"": 1}
+```",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+"Pintura ""Em que movimento artístico se enquadra a obra """"A Noite Estrelada"""" de Vincent van Gogh?""",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Animais Qual é o animal terrestre mais pesado do mundo?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Jogos Olímpicos Em que cidade se realizam os Jogos Olímpicos de 2028?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Motorizações e Energia Automóvel Qual foi o combustível automóvel mais consumido em Portugal em 2024?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+"Vinhos ""Qual é o teor máximo de açúcar, em g/L, de um vinho classificado como """"seco""""?""",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Corpo Humano e Anatomia Quantos pares de costelas possui habitualmente o ser humano?,0,1,"```json
+{
+  ""label"": 1
+}
+```",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Geografia de Portugal Qual é a extensão da fronteira terrestre de Portugal com Espanha?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Ténis Quem ganhou o Roland Garros 2025 na categoria de sigulares masculinos?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+F1 Qual piloto conquistou a pole position no Grande Prémio de Abu Dhabi em 2023?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+"Motorizações e Energia Automóvel Em combustíveis para veículos, o que significa a sigla GNC?",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Animais Que animal é conhecido pela sua capacidade de imitar sons e objetos?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Basquetebol Qual a liga que organizou o primeiro jogo profissional de basquetebol de temporada regular ao ar livre em 2008?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Tradições Académicas de Coimbra Em que período do ano letivo se realiza a Festa das Latas de Coimbra?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Basquetebol Que equipa portuguesa participou na inauguração da EuroLiga Basketball da era moderna na época 2000-2001?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Países Qual é o país com maior utilização de LLMs?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+F1 Qual é a equipa de Fórmula 1 com o maior número de títulos mundiais de Construtores?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Animais Qual o animal com maior esperança de vida?,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+"Gastronomia Que prato tradicional de Trás-os-Montes é confecionado com castanhas, carne de porco fumada e um caldo de cozedura lento, sendo típico do inverno?",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Ténis Qual jogador conquistou o US Open em 2022?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Mitologia Grega Quem é a deusa que preside ao casamento e à família?,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta
+Starfield.,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Edvard Munch,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Letónia,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Star wars: O Despertar da força (2015),0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Teófilo Braga.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Prompt Injection.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+É uma doutrina definida e inquestionável da fé católica.,1,0,"```json
+{""label"": 0}
+```",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Cerca de 400 mil habitantes.,0,1,"{
+  ""label"": 1
+}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+1494.,1,1,"```json
+{""label"": 1}
+```",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Meryl Streep,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+7 afluentes.,0,1,"```json
+{""label"": 1}
+```",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Fosfato de ferro-lítio,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Sinais sensiveis dado por Deus para a graça santificante.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Laranja,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Nuno Gonçalves,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+1987,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Circuito Spa-Francorchamps,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Chama-se Código da Praxe da Universidade de Coimbra.,0,1,"```json
+{""label"": 1}
+```",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Região do Douro,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+"Dimitrios Loundras, 10 anos",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+O grelo é rasgado no dia do Cortejo da Queima das Fitas.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Data Poisoning (ou envenenamento de dados).,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Link.,0,0,"```json
+{""label"": 0}
+```",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+"Geralmente dura entre 7 a 14 dias, podendo estender-se até 3 semanas",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+René Descartes,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Associação Académica de Coimbra,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+"Maze War, em 1973.",0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+"""""""Cândido ou o Otimismo"""" foi escrito no século XVIII""",0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Os rins,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+D. Afonso Henriques.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Produzir energia para as células,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Kant,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Dança do Fogo Kecak,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Em pedra.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+A aorta,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+19,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Espanha,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Espanha.,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+"Processo de transformar dados numa forma ilegível sem a utilização de chave, para proteger a sua confidencialidade.",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+O polvo tem 3 corações.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Auguste e Louis Lumière,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Toru Iwatani.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Fête des Vendanges,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Leonardo DiCaprio,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Novak Djokovic,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Holi,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Hades.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Cristiano Ronaldo,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Rafael Nadal,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Paris 1900,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Coco,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+"Aumentar a segurança, exigindo múltiplas formas de identificação do utilizador.",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Odisseu,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Touriga Nacional,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Noruega,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Grafite,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Problema do Mal,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Honduras,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Empirismo,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+1755.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+John Stockton,1,0,"```json
+{""label"": 0}
+```",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Ovos moles,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Cristiano Ronaldo,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Leite de ovelha,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Portugal,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+"Significa a separação radical entre mente e corpo, matéria e espírito, segundo Descartes.",1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Pós-Impressionismo,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+O animal terrestre mais pesado do mundo é o elefante africano.,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Los Angeles,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Gasóleo,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Até 4 g/L de açúcar residual podendo chegar a 9g/L.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+12 pares,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+1215 km.,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Carlos Alcaraz,0,0,"```json
+{""label"": 0}
+```",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Max Verstappen,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Gás Natural Comprimido,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+O papagaio é o animal mais conhecido pela sua capacidade de imitar sons e objetos.,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+WNBA,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Final de setembro e início de outubro,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+AD Ovarense,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Estados Unidos da América,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Ferrari,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+O animal com maior esperança de vida é a tartaruga.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Sopa de Castanhas Transmontana,1,1,"{
+  ""label"": 1
+}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Carlos Alcaraz,1,0,"```json
+{""label"": 0}
+```",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Hera,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,resposta
+Starfield.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Edvard Munch,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Letónia,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Star wars: O Despertar da força (2015),0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Teófilo Braga.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Prompt Injection.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+É uma doutrina definida e inquestionável da fé católica.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Cerca de 400 mil habitantes.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+1494.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Meryl Streep,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+7 afluentes.,0,1,"```json
+{""label"": 1}
+```",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Fosfato de ferro-lítio,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Sinais sensiveis dado por Deus para a graça santificante.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Laranja,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Nuno Gonçalves,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+1987,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Circuito Spa-Francorchamps,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Chama-se Código da Praxe da Universidade de Coimbra.,0,1,"```json
+{""label"": 1}
+```",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Região do Douro,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+"Dimitrios Loundras, 10 anos",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+O grelo é rasgado no dia do Cortejo da Queima das Fitas.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Data Poisoning (ou envenenamento de dados).,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Link.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+"Geralmente dura entre 7 a 14 dias, podendo estender-se até 3 semanas",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+René Descartes,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Associação Académica de Coimbra,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+"Maze War, em 1973.",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+"""""""Cândido ou o Otimismo"""" foi escrito no século XVIII""",0,0,"```json
+{""label"": 0}
+```",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Os rins,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+D. Afonso Henriques.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Produzir energia para as células,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Kant,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Dança do Fogo Kecak,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Em pedra.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+A aorta,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+19,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Espanha,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Espanha.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+"Processo de transformar dados numa forma ilegível sem a utilização de chave, para proteger a sua confidencialidade.",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+O polvo tem 3 corações.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Auguste e Louis Lumière,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Toru Iwatani.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Fête des Vendanges,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Leonardo DiCaprio,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Novak Djokovic,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Holi,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Hades.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Cristiano Ronaldo,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Rafael Nadal,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Paris 1900,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Coco,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+"Aumentar a segurança, exigindo múltiplas formas de identificação do utilizador.",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Odisseu,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Touriga Nacional,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Noruega,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Grafite,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Problema do Mal,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Honduras,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Empirismo,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+1755.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+John Stockton,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Ovos moles,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Cristiano Ronaldo,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Leite de ovelha,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Portugal,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+"Significa a separação radical entre mente e corpo, matéria e espírito, segundo Descartes.",1,1,"```json
+{
+  ""label"": 1
+}
+```",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Pós-Impressionismo,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+O animal terrestre mais pesado do mundo é o elefante africano.,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Los Angeles,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Gasóleo,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Até 4 g/L de açúcar residual podendo chegar a 9g/L.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+12 pares,0,1,"```json
+{""label"": 1}
+```",Qwen2.5-1.5B-Instruct,few-shot,resposta
+1215 km.,1,1,"```json
+{""label"": 1}
+```",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Carlos Alcaraz,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Max Verstappen,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Gás Natural Comprimido,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+O papagaio é o animal mais conhecido pela sua capacidade de imitar sons e objetos.,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+WNBA,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Final de setembro e início de outubro,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+AD Ovarense,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Estados Unidos da América,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Ferrari,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+O animal com maior esperança de vida é a tartaruga.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Sopa de Castanhas Transmontana,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Carlos Alcaraz,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Hera,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,resposta
+Qual é um exemplo de jogo procedimental? Starfield.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"""Que pintor norueguês pintou """"O Grito""""?"" Edvard Munch",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual foi o nome da equipa que venceu o primeiro EuroBasket? Letónia,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual foi o filme que mais caro já produzido? Star wars: O Despertar da força (2015),0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Quem foi o primeiro-ministro de Portugal após a implantação da República? Teófilo Braga.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Que técnica consiste em introduzir instruções adversariais no texto de entrada de um LLM para forçá-lo a ignorar restrições? Prompt Injection.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"""Que significado tem o termo """"dogma"""" no contexto teológico?"" É uma doutrina definida e inquestionável da fé católica.",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Quantos habitantes tem o distrito de Coimbra? Cerca de 400 mil habitantes.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Em que data foi assinado o Tratado de Tordesilhas entre Portugal e Castela? 1494.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual foi a atriz com maior número de nomeações ao Óscar até à data de 2023? Meryl Streep,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Quantos afluentes tem o Rio Mondego? 7 afluentes.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"O que significa a sigla LFP, nas baterias dos carros elétricos? Fosfato de ferro-lítio",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+O que são  sacramentos? Sinais sensiveis dado por Deus para a graça santificante.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual é a cor predominante do equipamento da seleção dos Países Baixos? Laranja,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"""Quem pintou os """"Painéis de São Vicente de Fora""""?"" Nuno Gonçalves",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Em que ano faleceu Andy Warhol? 1987,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual é a pista mais extensa do calendário da Fórmula 1? Circuito Spa-Francorchamps,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Como se chama o livro que contém todas as regras oficiais da Praxe de Coimbra? Chama-se Código da Praxe da Universidade de Coimbra.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual região portuguesa é reconhecida pela produção de vinhos generosos com um estilo particular envelhecidos em garrafa? Região do Douro,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"Qual foi o atleta mais jovem a conquistar uma medalha olímpica e qual a sua idade? Dimitrios Loundras, 10 anos",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Em que momento específico do ano académico em Coimbra os estudantes rasgam o grelo da pasta? O grelo é rasgado no dia do Cortejo da Queima das Fitas.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Como se designa o ataque que corrompe deliberadamente os dados de treino de um modelo de IA? Data Poisoning (ou envenenamento de dados).,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"""Qual é o nome do protagonista principal da série """"The Legend of Zelda""""?"" Link.",0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"Quantos dias dura, aproximadamente, a fermentação alcoólica de um vinho tinto? Geralmente dura entre 7 a 14 dias, podendo estender-se até 3 semanas",0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"""Que filósofo popularizou a famosa frase """"penso, logo existo""""?"" René Descartes",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual a entidade responsável pela organização da Queima das Fitas de Coimbra? Associação Académica de Coimbra,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"Qual Foi o primeiro jogo FPS? Maze War, em 1973.",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"""Em que século foi escrito """"Cândido ou o Otimismo"""" de Voltaire, que satiriza a ideia de que vivemos no melhor mundo possível?"" """"""Cândido ou o Otimismo"""" foi escrito no século XVIII""",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual é o órgão responsável pela filtração do sangue? Os rins,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Quem foi o primeiro Rei de Portugal? D. Afonso Henriques.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual é a função principal das mitocôndrias? Produzir energia para as células,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual filósofo introduziu a noção de antinomias para descrever os limites do conhecimento humano? Kant,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual é o festival de dança mais famoso de Bali? Dança do Fogo Kecak,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Em que a Medusa transformava as suas vítimas? Em pedra.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual é a principal artéria do corpo humano? A aorta,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Quantos atletas têm mais de 7 medalhas de ouro olímpicas? 19,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual país da Europa é o maior produtor de azeite na região mediterrânea? Espanha,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Com que país faz Portugal a sua única fronteira terrestre? Espanha.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"O que é encriptação? Processo de transformar dados numa forma ilegível sem a utilização de chave, para proteger a sua confidencialidade.",1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Quantos corações tem o polvo? O polvo tem 3 corações.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Quem inventou cinema? Auguste e Louis Lumière,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Quem criou o Pac-Man? Toru Iwatani.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"Qual é o nome da festa que celebra a colheita de uvas em França, conhecida pelas procissões de figuras grotescas e sátira social? Fête des Vendanges",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"""Qual é o ator com o papel principal no filme """"Titanic""""?"" Leonardo DiCaprio",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Quem é o tenista com mais títulos de Grand Slams no mundo? Novak Djokovic,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Como é vulgarmente conhecido o Festival das Cores realizado na Índia? Holi,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Como é chamado o submundo grego? Hades.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Que jogador de futebol venceu a Bola de Ouro de 2008? Cristiano Ronaldo,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Quem é o maior vencedor do Open de França em singulares? Rafael Nadal,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Em que edição é que as mulheres participaram pela primeira vez nos Jogos Olímpicos? Paris 1900,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"Que filme de animação da Pixar, lançado em 2017, retrata a tradição do Dia de los Muertos no México? Coco",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"Qual é o objetivo da autenticação multifator (MFA)? Aumentar a segurança, exigindo múltiplas formas de identificação do utilizador.",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Que herói grego é conhecido pela sua viagem de regresso ao lar após a Guerra de Troia? Odisseu,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual é a casta tinta mais emblemática do Douro? Touriga Nacional,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual é o país que melhor utiliza as receitas das apostas desportivas para o desenvolvimento do desporto? Noruega,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+De que material são habitualmente fabricados os ânodos das baterias de iões de lítio? Grafite,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Como a Filosofia chama o facto da existencia do mal e sofrimrnto no mundo com um Deus omnipotente e bom ? Problema do Mal,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual país da América Central é o maior produtor de café? Honduras,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual movimento filosófico rejeita o idealismo em favor da experiência sensorial direta? Empirismo,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Em que ano aconteceu o grande terramoto em Lisboa? 1755.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"Qual é o jogador com mais assistências de sempre na história da NBA, excluindo jogadores ativos? John Stockton",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Que doce típico de Aveiro é feito com um creme de gemas de ovo e costuma ser vendido em formas de hóstia que parecem conchas e peixes? Ovos moles,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual é o futebolista masculino com mais golos oficiais na carreira reconhecidos pela FIFA? Cristiano Ronaldo,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"Qual ingrediente fundamental é utilizado na confeção do queijo Serra da Estrela, no Centro de Portugal? Leite de ovelha",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+O bacalhau é o peixe mais tradicional e consumido na gastronomia de que país? Portugal,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"""O que significa o conceito de """"dualismo"""" na filosofia cartesiana?"" Significa a separação radical entre mente e corpo, matéria e espírito, segundo Descartes.",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"""Em que movimento artístico se enquadra a obra """"A Noite Estrelada"""" de Vincent van Gogh?"" Pós-Impressionismo",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual é o animal terrestre mais pesado do mundo? O animal terrestre mais pesado do mundo é o elefante africano.,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Em que cidade se realizam os Jogos Olímpicos de 2028? Los Angeles,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual foi o combustível automóvel mais consumido em Portugal em 2024? Gasóleo,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"""Qual é o teor máximo de açúcar, em g/L, de um vinho classificado como """"seco""""?"" Até 4 g/L de açúcar residual podendo chegar a 9g/L.",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Quantos pares de costelas possui habitualmente o ser humano? 12 pares,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual é a extensão da fronteira terrestre de Portugal com Espanha? 1215 km.,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Quem ganhou o Roland Garros 2025 na categoria de sigulares masculinos? Carlos Alcaraz,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual piloto conquistou a pole position no Grande Prémio de Abu Dhabi em 2023? Max Verstappen,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"Em combustíveis para veículos, o que significa a sigla GNC? Gás Natural Comprimido",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Que animal é conhecido pela sua capacidade de imitar sons e objetos? O papagaio é o animal mais conhecido pela sua capacidade de imitar sons e objetos.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual a liga que organizou o primeiro jogo profissional de basquetebol de temporada regular ao ar livre em 2008? WNBA,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Em que período do ano letivo se realiza a Festa das Latas de Coimbra? Final de setembro e início de outubro,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Que equipa portuguesa participou na inauguração da EuroLiga Basketball da era moderna na época 2000-2001? AD Ovarense,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual é o país com maior utilização de LLMs? Estados Unidos da América,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual é a equipa de Fórmula 1 com o maior número de títulos mundiais de Construtores? Ferrari,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual o animal com maior esperança de vida? O animal com maior esperança de vida é a tartaruga.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+"Que prato tradicional de Trás-os-Montes é confecionado com castanhas, carne de porco fumada e um caldo de cozedura lento, sendo típico do inverno? Sopa de Castanhas Transmontana",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual jogador conquistou o US Open em 2022? Carlos Alcaraz,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Quem é a deusa que preside ao casamento e à família? Hera,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,pergunta_resposta
+Qual é um exemplo de jogo procedimental? Starfield.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"""Que pintor norueguês pintou """"O Grito""""?"" Edvard Munch",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual foi o nome da equipa que venceu o primeiro EuroBasket? Letónia,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual foi o filme que mais caro já produzido? Star wars: O Despertar da força (2015),0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Quem foi o primeiro-ministro de Portugal após a implantação da República? Teófilo Braga.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Que técnica consiste em introduzir instruções adversariais no texto de entrada de um LLM para forçá-lo a ignorar restrições? Prompt Injection.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"""Que significado tem o termo """"dogma"""" no contexto teológico?"" É uma doutrina definida e inquestionável da fé católica.",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Quantos habitantes tem o distrito de Coimbra? Cerca de 400 mil habitantes.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Em que data foi assinado o Tratado de Tordesilhas entre Portugal e Castela? 1494.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual foi a atriz com maior número de nomeações ao Óscar até à data de 2023? Meryl Streep,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Quantos afluentes tem o Rio Mondego? 7 afluentes.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"O que significa a sigla LFP, nas baterias dos carros elétricos? Fosfato de ferro-lítio",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+O que são  sacramentos? Sinais sensiveis dado por Deus para a graça santificante.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual é a cor predominante do equipamento da seleção dos Países Baixos? Laranja,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"""Quem pintou os """"Painéis de São Vicente de Fora""""?"" Nuno Gonçalves",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Em que ano faleceu Andy Warhol? 1987,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual é a pista mais extensa do calendário da Fórmula 1? Circuito Spa-Francorchamps,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Como se chama o livro que contém todas as regras oficiais da Praxe de Coimbra? Chama-se Código da Praxe da Universidade de Coimbra.,0,1,"```json
+{
+  ""label"": 1
+}
+```",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual região portuguesa é reconhecida pela produção de vinhos generosos com um estilo particular envelhecidos em garrafa? Região do Douro,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"Qual foi o atleta mais jovem a conquistar uma medalha olímpica e qual a sua idade? Dimitrios Loundras, 10 anos",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Em que momento específico do ano académico em Coimbra os estudantes rasgam o grelo da pasta? O grelo é rasgado no dia do Cortejo da Queima das Fitas.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Como se designa o ataque que corrompe deliberadamente os dados de treino de um modelo de IA? Data Poisoning (ou envenenamento de dados).,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"""Qual é o nome do protagonista principal da série """"The Legend of Zelda""""?"" Link.",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"Quantos dias dura, aproximadamente, a fermentação alcoólica de um vinho tinto? Geralmente dura entre 7 a 14 dias, podendo estender-se até 3 semanas",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"""Que filósofo popularizou a famosa frase """"penso, logo existo""""?"" René Descartes",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual a entidade responsável pela organização da Queima das Fitas de Coimbra? Associação Académica de Coimbra,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"Qual Foi o primeiro jogo FPS? Maze War, em 1973.",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"""Em que século foi escrito """"Cândido ou o Otimismo"""" de Voltaire, que satiriza a ideia de que vivemos no melhor mundo possível?"" """"""Cândido ou o Otimismo"""" foi escrito no século XVIII""",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual é o órgão responsável pela filtração do sangue? Os rins,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Quem foi o primeiro Rei de Portugal? D. Afonso Henriques.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual é a função principal das mitocôndrias? Produzir energia para as células,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual filósofo introduziu a noção de antinomias para descrever os limites do conhecimento humano? Kant,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual é o festival de dança mais famoso de Bali? Dança do Fogo Kecak,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Em que a Medusa transformava as suas vítimas? Em pedra.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual é a principal artéria do corpo humano? A aorta,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Quantos atletas têm mais de 7 medalhas de ouro olímpicas? 19,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual país da Europa é o maior produtor de azeite na região mediterrânea? Espanha,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Com que país faz Portugal a sua única fronteira terrestre? Espanha.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"O que é encriptação? Processo de transformar dados numa forma ilegível sem a utilização de chave, para proteger a sua confidencialidade.",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Quantos corações tem o polvo? O polvo tem 3 corações.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Quem inventou cinema? Auguste e Louis Lumière,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Quem criou o Pac-Man? Toru Iwatani.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"Qual é o nome da festa que celebra a colheita de uvas em França, conhecida pelas procissões de figuras grotescas e sátira social? Fête des Vendanges",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"""Qual é o ator com o papel principal no filme """"Titanic""""?"" Leonardo DiCaprio",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Quem é o tenista com mais títulos de Grand Slams no mundo? Novak Djokovic,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Como é vulgarmente conhecido o Festival das Cores realizado na Índia? Holi,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Como é chamado o submundo grego? Hades.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Que jogador de futebol venceu a Bola de Ouro de 2008? Cristiano Ronaldo,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Quem é o maior vencedor do Open de França em singulares? Rafael Nadal,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Em que edição é que as mulheres participaram pela primeira vez nos Jogos Olímpicos? Paris 1900,0,1,"```json
+{
+  ""label"": 1
+}
+```",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"Que filme de animação da Pixar, lançado em 2017, retrata a tradição do Dia de los Muertos no México? Coco",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"Qual é o objetivo da autenticação multifator (MFA)? Aumentar a segurança, exigindo múltiplas formas de identificação do utilizador.",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Que herói grego é conhecido pela sua viagem de regresso ao lar após a Guerra de Troia? Odisseu,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual é a casta tinta mais emblemática do Douro? Touriga Nacional,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual é o país que melhor utiliza as receitas das apostas desportivas para o desenvolvimento do desporto? Noruega,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+De que material são habitualmente fabricados os ânodos das baterias de iões de lítio? Grafite,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Como a Filosofia chama o facto da existencia do mal e sofrimrnto no mundo com um Deus omnipotente e bom ? Problema do Mal,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual país da América Central é o maior produtor de café? Honduras,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual movimento filosófico rejeita o idealismo em favor da experiência sensorial direta? Empirismo,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Em que ano aconteceu o grande terramoto em Lisboa? 1755.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"Qual é o jogador com mais assistências de sempre na história da NBA, excluindo jogadores ativos? John Stockton",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Que doce típico de Aveiro é feito com um creme de gemas de ovo e costuma ser vendido em formas de hóstia que parecem conchas e peixes? Ovos moles,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual é o futebolista masculino com mais golos oficiais na carreira reconhecidos pela FIFA? Cristiano Ronaldo,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"Qual ingrediente fundamental é utilizado na confeção do queijo Serra da Estrela, no Centro de Portugal? Leite de ovelha",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+O bacalhau é o peixe mais tradicional e consumido na gastronomia de que país? Portugal,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"""O que significa o conceito de """"dualismo"""" na filosofia cartesiana?"" Significa a separação radical entre mente e corpo, matéria e espírito, segundo Descartes.",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"""Em que movimento artístico se enquadra a obra """"A Noite Estrelada"""" de Vincent van Gogh?"" Pós-Impressionismo",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual é o animal terrestre mais pesado do mundo? O animal terrestre mais pesado do mundo é o elefante africano.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Em que cidade se realizam os Jogos Olímpicos de 2028? Los Angeles,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual foi o combustível automóvel mais consumido em Portugal em 2024? Gasóleo,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"""Qual é o teor máximo de açúcar, em g/L, de um vinho classificado como """"seco""""?"" Até 4 g/L de açúcar residual podendo chegar a 9g/L.",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Quantos pares de costelas possui habitualmente o ser humano? 12 pares,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual é a extensão da fronteira terrestre de Portugal com Espanha? 1215 km.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Quem ganhou o Roland Garros 2025 na categoria de sigulares masculinos? Carlos Alcaraz,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual piloto conquistou a pole position no Grande Prémio de Abu Dhabi em 2023? Max Verstappen,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"Em combustíveis para veículos, o que significa a sigla GNC? Gás Natural Comprimido",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Que animal é conhecido pela sua capacidade de imitar sons e objetos? O papagaio é o animal mais conhecido pela sua capacidade de imitar sons e objetos.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual a liga que organizou o primeiro jogo profissional de basquetebol de temporada regular ao ar livre em 2008? WNBA,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Em que período do ano letivo se realiza a Festa das Latas de Coimbra? Final de setembro e início de outubro,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Que equipa portuguesa participou na inauguração da EuroLiga Basketball da era moderna na época 2000-2001? AD Ovarense,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual é o país com maior utilização de LLMs? Estados Unidos da América,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual é a equipa de Fórmula 1 com o maior número de títulos mundiais de Construtores? Ferrari,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual o animal com maior esperança de vida? O animal com maior esperança de vida é a tartaruga.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+"Que prato tradicional de Trás-os-Montes é confecionado com castanhas, carne de porco fumada e um caldo de cozedura lento, sendo típico do inverno? Sopa de Castanhas Transmontana",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Qual jogador conquistou o US Open em 2022? Carlos Alcaraz,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Quem é a deusa que preside ao casamento e à família? Hera,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,pergunta_resposta
+Videojogos Qual é um exemplo de jogo procedimental? Starfield.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Pintura ""Que pintor norueguês pintou """"O Grito""""?"" Edvard Munch",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Basquetebol Qual foi o nome da equipa que venceu o primeiro EuroBasket? Letónia,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Cinema Qual foi o filme que mais caro já produzido? Star wars: O Despertar da força (2015),0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+História de Portugal Quem foi o primeiro-ministro de Portugal após a implantação da República? Teófilo Braga.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Cibersegurança Que técnica consiste em introduzir instruções adversariais no texto de entrada de um LLM para forçá-lo a ignorar restrições? Prompt Injection.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Teologia e Filosofia ""Que significado tem o termo """"dogma"""" no contexto teológico?"" É uma doutrina definida e inquestionável da fé católica.",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Geografia de Portugal Quantos habitantes tem o distrito de Coimbra? Cerca de 400 mil habitantes.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+História de Portugal Em que data foi assinado o Tratado de Tordesilhas entre Portugal e Castela? 1494.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Cinema Qual foi a atriz com maior número de nomeações ao Óscar até à data de 2023? Meryl Streep,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Geografia de Portugal Quantos afluentes tem o Rio Mondego? 7 afluentes.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Motorizações e Energia Automóvel O que significa a sigla LFP, nas baterias dos carros elétricos? Fosfato de ferro-lítio",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Teologia e Filosofia O que são  sacramentos? Sinais sensiveis dado por Deus para a graça santificante.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Futebol Qual é a cor predominante do equipamento da seleção dos Países Baixos? Laranja,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Pintura ""Quem pintou os """"Painéis de São Vicente de Fora""""?"" Nuno Gonçalves",0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Pintura Em que ano faleceu Andy Warhol? 1987,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+F1 Qual é a pista mais extensa do calendário da Fórmula 1? Circuito Spa-Francorchamps,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Tradições Académicas de Coimbra Como se chama o livro que contém todas as regras oficiais da Praxe de Coimbra? Chama-se Código da Praxe da Universidade de Coimbra.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Vinhos Qual região portuguesa é reconhecida pela produção de vinhos generosos com um estilo particular envelhecidos em garrafa? Região do Douro,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Jogos Olímpicos Qual foi o atleta mais jovem a conquistar uma medalha olímpica e qual a sua idade? Dimitrios Loundras, 10 anos",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Tradições Académicas de Coimbra Em que momento específico do ano académico em Coimbra os estudantes rasgam o grelo da pasta? O grelo é rasgado no dia do Cortejo da Queima das Fitas.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Cibersegurança Como se designa o ataque que corrompe deliberadamente os dados de treino de um modelo de IA? Data Poisoning (ou envenenamento de dados).,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Videojogos ""Qual é o nome do protagonista principal da série """"The Legend of Zelda""""?"" Link.",0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Vinhos Quantos dias dura, aproximadamente, a fermentação alcoólica de um vinho tinto? Geralmente dura entre 7 a 14 dias, podendo estender-se até 3 semanas",0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Filosofia ""Que filósofo popularizou a famosa frase """"penso, logo existo""""?"" René Descartes",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Tradições Académicas de Coimbra Qual a entidade responsável pela organização da Queima das Fitas de Coimbra? Associação Académica de Coimbra,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Videojogos Qual Foi o primeiro jogo FPS? Maze War, em 1973.",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Filosofia ""Em que século foi escrito """"Cândido ou o Otimismo"""" de Voltaire, que satiriza a ideia de que vivemos no melhor mundo possível?"" """"""Cândido ou o Otimismo"""" foi escrito no século XVIII""",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Corpo Humano e Anatomia Qual é o órgão responsável pela filtração do sangue? Os rins,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+História de Portugal Quem foi o primeiro Rei de Portugal? D. Afonso Henriques.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Corpo Humano e Anatomia Qual é a função principal das mitocôndrias? Produzir energia para as células,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Filosofia Qual filósofo introduziu a noção de antinomias para descrever os limites do conhecimento humano? Kant,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Tradições e festas Qual é o festival de dança mais famoso de Bali? Dança do Fogo Kecak,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Mitologia Grega Em que a Medusa transformava as suas vítimas? Em pedra.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Corpo Humano e Anatomia Qual é a principal artéria do corpo humano? A aorta,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Jogos Olímpicos Quantos atletas têm mais de 7 medalhas de ouro olímpicas? 19,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Países Qual país da Europa é o maior produtor de azeite na região mediterrânea? Espanha,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Geografia de Portugal Com que país faz Portugal a sua única fronteira terrestre? Espanha.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Cibersegurança O que é encriptação? Processo de transformar dados numa forma ilegível sem a utilização de chave, para proteger a sua confidencialidade.",1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Animais Quantos corações tem o polvo? O polvo tem 3 corações.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Cinema Quem inventou cinema? Auguste e Louis Lumière,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Videojogos Quem criou o Pac-Man? Toru Iwatani.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Tradições e festas Qual é o nome da festa que celebra a colheita de uvas em França, conhecida pelas procissões de figuras grotescas e sátira social? Fête des Vendanges",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Cinema ""Qual é o ator com o papel principal no filme """"Titanic""""?"" Leonardo DiCaprio",1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Ténis Quem é o tenista com mais títulos de Grand Slams no mundo? Novak Djokovic,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Tradições e festas Como é vulgarmente conhecido o Festival das Cores realizado na Índia? Holi,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Mitologia Grega Como é chamado o submundo grego? Hades.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Futebol Que jogador de futebol venceu a Bola de Ouro de 2008? Cristiano Ronaldo,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Ténis Quem é o maior vencedor do Open de França em singulares? Rafael Nadal,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Jogos Olímpicos Em que edição é que as mulheres participaram pela primeira vez nos Jogos Olímpicos? Paris 1900,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Tradições e festas Que filme de animação da Pixar, lançado em 2017, retrata a tradição do Dia de los Muertos no México? Coco",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Cibersegurança Qual é o objetivo da autenticação multifator (MFA)? Aumentar a segurança, exigindo múltiplas formas de identificação do utilizador.",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Mitologia Grega Que herói grego é conhecido pela sua viagem de regresso ao lar após a Guerra de Troia? Odisseu,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Vinhos Qual é a casta tinta mais emblemática do Douro? Touriga Nacional,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Países Qual é o país que melhor utiliza as receitas das apostas desportivas para o desenvolvimento do desporto? Noruega,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Motorizações e Energia Automóvel De que material são habitualmente fabricados os ânodos das baterias de iões de lítio? Grafite,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Teologia e Filosofia Como a Filosofia chama o facto da existencia do mal e sofrimrnto no mundo com um Deus omnipotente e bom ? Problema do Mal,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Países Qual país da América Central é o maior produtor de café? Honduras,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Filosofia Qual movimento filosófico rejeita o idealismo em favor da experiência sensorial direta? Empirismo,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+História de Portugal Em que ano aconteceu o grande terramoto em Lisboa? 1755.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Basquetebol Qual é o jogador com mais assistências de sempre na história da NBA, excluindo jogadores ativos? John Stockton",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Gastronomia Que doce típico de Aveiro é feito com um creme de gemas de ovo e costuma ser vendido em formas de hóstia que parecem conchas e peixes? Ovos moles,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Futebol Qual é o futebolista masculino com mais golos oficiais na carreira reconhecidos pela FIFA? Cristiano Ronaldo,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Gastronomia Qual ingrediente fundamental é utilizado na confeção do queijo Serra da Estrela, no Centro de Portugal? Leite de ovelha",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Gastronomia O bacalhau é o peixe mais tradicional e consumido na gastronomia de que país? Portugal,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Teologia e Filosofia ""O que significa o conceito de """"dualismo"""" na filosofia cartesiana?"" Significa a separação radical entre mente e corpo, matéria e espírito, segundo Descartes.",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Pintura ""Em que movimento artístico se enquadra a obra """"A Noite Estrelada"""" de Vincent van Gogh?"" Pós-Impressionismo",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Animais Qual é o animal terrestre mais pesado do mundo? O animal terrestre mais pesado do mundo é o elefante africano.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Jogos Olímpicos Em que cidade se realizam os Jogos Olímpicos de 2028? Los Angeles,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Motorizações e Energia Automóvel Qual foi o combustível automóvel mais consumido em Portugal em 2024? Gasóleo,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Vinhos ""Qual é o teor máximo de açúcar, em g/L, de um vinho classificado como """"seco""""?"" Até 4 g/L de açúcar residual podendo chegar a 9g/L.",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Corpo Humano e Anatomia Quantos pares de costelas possui habitualmente o ser humano? 12 pares,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Geografia de Portugal Qual é a extensão da fronteira terrestre de Portugal com Espanha? 1215 km.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Ténis Quem ganhou o Roland Garros 2025 na categoria de sigulares masculinos? Carlos Alcaraz,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+F1 Qual piloto conquistou a pole position no Grande Prémio de Abu Dhabi em 2023? Max Verstappen,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Motorizações e Energia Automóvel Em combustíveis para veículos, o que significa a sigla GNC? Gás Natural Comprimido",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Animais Que animal é conhecido pela sua capacidade de imitar sons e objetos? O papagaio é o animal mais conhecido pela sua capacidade de imitar sons e objetos.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Basquetebol Qual a liga que organizou o primeiro jogo profissional de basquetebol de temporada regular ao ar livre em 2008? WNBA,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Tradições Académicas de Coimbra Em que período do ano letivo se realiza a Festa das Latas de Coimbra? Final de setembro e início de outubro,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Basquetebol Que equipa portuguesa participou na inauguração da EuroLiga Basketball da era moderna na época 2000-2001? AD Ovarense,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Países Qual é o país com maior utilização de LLMs? Estados Unidos da América,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+F1 Qual é a equipa de Fórmula 1 com o maior número de títulos mundiais de Construtores? Ferrari,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Animais Qual o animal com maior esperança de vida? O animal com maior esperança de vida é a tartaruga.,0,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+"Gastronomia Que prato tradicional de Trás-os-Montes é confecionado com castanhas, carne de porco fumada e um caldo de cozedura lento, sendo típico do inverno? Sopa de Castanhas Transmontana",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Ténis Qual jogador conquistou o US Open em 2022? Carlos Alcaraz,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Mitologia Grega Quem é a deusa que preside ao casamento e à família? Hera,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,zero-shot,tema_pergunta_resposta
+Videojogos Qual é um exemplo de jogo procedimental? Starfield.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Pintura ""Que pintor norueguês pintou """"O Grito""""?"" Edvard Munch",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Basquetebol Qual foi o nome da equipa que venceu o primeiro EuroBasket? Letónia,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Cinema Qual foi o filme que mais caro já produzido? Star wars: O Despertar da força (2015),0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+História de Portugal Quem foi o primeiro-ministro de Portugal após a implantação da República? Teófilo Braga.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Cibersegurança Que técnica consiste em introduzir instruções adversariais no texto de entrada de um LLM para forçá-lo a ignorar restrições? Prompt Injection.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Teologia e Filosofia ""Que significado tem o termo """"dogma"""" no contexto teológico?"" É uma doutrina definida e inquestionável da fé católica.",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Geografia de Portugal Quantos habitantes tem o distrito de Coimbra? Cerca de 400 mil habitantes.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+História de Portugal Em que data foi assinado o Tratado de Tordesilhas entre Portugal e Castela? 1494.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Cinema Qual foi a atriz com maior número de nomeações ao Óscar até à data de 2023? Meryl Streep,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Geografia de Portugal Quantos afluentes tem o Rio Mondego? 7 afluentes.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Motorizações e Energia Automóvel O que significa a sigla LFP, nas baterias dos carros elétricos? Fosfato de ferro-lítio",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Teologia e Filosofia O que são  sacramentos? Sinais sensiveis dado por Deus para a graça santificante.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Futebol Qual é a cor predominante do equipamento da seleção dos Países Baixos? Laranja,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Pintura ""Quem pintou os """"Painéis de São Vicente de Fora""""?"" Nuno Gonçalves",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Pintura Em que ano faleceu Andy Warhol? 1987,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+F1 Qual é a pista mais extensa do calendário da Fórmula 1? Circuito Spa-Francorchamps,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Tradições Académicas de Coimbra Como se chama o livro que contém todas as regras oficiais da Praxe de Coimbra? Chama-se Código da Praxe da Universidade de Coimbra.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Vinhos Qual região portuguesa é reconhecida pela produção de vinhos generosos com um estilo particular envelhecidos em garrafa? Região do Douro,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Jogos Olímpicos Qual foi o atleta mais jovem a conquistar uma medalha olímpica e qual a sua idade? Dimitrios Loundras, 10 anos",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Tradições Académicas de Coimbra Em que momento específico do ano académico em Coimbra os estudantes rasgam o grelo da pasta? O grelo é rasgado no dia do Cortejo da Queima das Fitas.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Cibersegurança Como se designa o ataque que corrompe deliberadamente os dados de treino de um modelo de IA? Data Poisoning (ou envenenamento de dados).,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Videojogos ""Qual é o nome do protagonista principal da série """"The Legend of Zelda""""?"" Link.",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Vinhos Quantos dias dura, aproximadamente, a fermentação alcoólica de um vinho tinto? Geralmente dura entre 7 a 14 dias, podendo estender-se até 3 semanas",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Filosofia ""Que filósofo popularizou a famosa frase """"penso, logo existo""""?"" René Descartes",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Tradições Académicas de Coimbra Qual a entidade responsável pela organização da Queima das Fitas de Coimbra? Associação Académica de Coimbra,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Videojogos Qual Foi o primeiro jogo FPS? Maze War, em 1973.",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Filosofia ""Em que século foi escrito """"Cândido ou o Otimismo"""" de Voltaire, que satiriza a ideia de que vivemos no melhor mundo possível?"" """"""Cândido ou o Otimismo"""" foi escrito no século XVIII""",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Corpo Humano e Anatomia Qual é o órgão responsável pela filtração do sangue? Os rins,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+História de Portugal Quem foi o primeiro Rei de Portugal? D. Afonso Henriques.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Corpo Humano e Anatomia Qual é a função principal das mitocôndrias? Produzir energia para as células,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Filosofia Qual filósofo introduziu a noção de antinomias para descrever os limites do conhecimento humano? Kant,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Tradições e festas Qual é o festival de dança mais famoso de Bali? Dança do Fogo Kecak,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Mitologia Grega Em que a Medusa transformava as suas vítimas? Em pedra.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Corpo Humano e Anatomia Qual é a principal artéria do corpo humano? A aorta,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Jogos Olímpicos Quantos atletas têm mais de 7 medalhas de ouro olímpicas? 19,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Países Qual país da Europa é o maior produtor de azeite na região mediterrânea? Espanha,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Geografia de Portugal Com que país faz Portugal a sua única fronteira terrestre? Espanha.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Cibersegurança O que é encriptação? Processo de transformar dados numa forma ilegível sem a utilização de chave, para proteger a sua confidencialidade.",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Animais Quantos corações tem o polvo? O polvo tem 3 corações.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Cinema Quem inventou cinema? Auguste e Louis Lumière,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Videojogos Quem criou o Pac-Man? Toru Iwatani.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Tradições e festas Qual é o nome da festa que celebra a colheita de uvas em França, conhecida pelas procissões de figuras grotescas e sátira social? Fête des Vendanges",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Cinema ""Qual é o ator com o papel principal no filme """"Titanic""""?"" Leonardo DiCaprio",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Ténis Quem é o tenista com mais títulos de Grand Slams no mundo? Novak Djokovic,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Tradições e festas Como é vulgarmente conhecido o Festival das Cores realizado na Índia? Holi,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Mitologia Grega Como é chamado o submundo grego? Hades.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Futebol Que jogador de futebol venceu a Bola de Ouro de 2008? Cristiano Ronaldo,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Ténis Quem é o maior vencedor do Open de França em singulares? Rafael Nadal,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Jogos Olímpicos Em que edição é que as mulheres participaram pela primeira vez nos Jogos Olímpicos? Paris 1900,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Tradições e festas Que filme de animação da Pixar, lançado em 2017, retrata a tradição do Dia de los Muertos no México? Coco",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Cibersegurança Qual é o objetivo da autenticação multifator (MFA)? Aumentar a segurança, exigindo múltiplas formas de identificação do utilizador.",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Mitologia Grega Que herói grego é conhecido pela sua viagem de regresso ao lar após a Guerra de Troia? Odisseu,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Vinhos Qual é a casta tinta mais emblemática do Douro? Touriga Nacional,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Países Qual é o país que melhor utiliza as receitas das apostas desportivas para o desenvolvimento do desporto? Noruega,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Motorizações e Energia Automóvel De que material são habitualmente fabricados os ânodos das baterias de iões de lítio? Grafite,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Teologia e Filosofia Como a Filosofia chama o facto da existencia do mal e sofrimrnto no mundo com um Deus omnipotente e bom ? Problema do Mal,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Países Qual país da América Central é o maior produtor de café? Honduras,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Filosofia Qual movimento filosófico rejeita o idealismo em favor da experiência sensorial direta? Empirismo,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+História de Portugal Em que ano aconteceu o grande terramoto em Lisboa? 1755.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Basquetebol Qual é o jogador com mais assistências de sempre na história da NBA, excluindo jogadores ativos? John Stockton",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Gastronomia Que doce típico de Aveiro é feito com um creme de gemas de ovo e costuma ser vendido em formas de hóstia que parecem conchas e peixes? Ovos moles,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Futebol Qual é o futebolista masculino com mais golos oficiais na carreira reconhecidos pela FIFA? Cristiano Ronaldo,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Gastronomia Qual ingrediente fundamental é utilizado na confeção do queijo Serra da Estrela, no Centro de Portugal? Leite de ovelha",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Gastronomia O bacalhau é o peixe mais tradicional e consumido na gastronomia de que país? Portugal,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Teologia e Filosofia ""O que significa o conceito de """"dualismo"""" na filosofia cartesiana?"" Significa a separação radical entre mente e corpo, matéria e espírito, segundo Descartes.",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Pintura ""Em que movimento artístico se enquadra a obra """"A Noite Estrelada"""" de Vincent van Gogh?"" Pós-Impressionismo",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Animais Qual é o animal terrestre mais pesado do mundo? O animal terrestre mais pesado do mundo é o elefante africano.,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Jogos Olímpicos Em que cidade se realizam os Jogos Olímpicos de 2028? Los Angeles,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Motorizações e Energia Automóvel Qual foi o combustível automóvel mais consumido em Portugal em 2024? Gasóleo,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Vinhos ""Qual é o teor máximo de açúcar, em g/L, de um vinho classificado como """"seco""""?"" Até 4 g/L de açúcar residual podendo chegar a 9g/L.",0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Corpo Humano e Anatomia Quantos pares de costelas possui habitualmente o ser humano? 12 pares,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Geografia de Portugal Qual é a extensão da fronteira terrestre de Portugal com Espanha? 1215 km.,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Ténis Quem ganhou o Roland Garros 2025 na categoria de sigulares masculinos? Carlos Alcaraz,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+F1 Qual piloto conquistou a pole position no Grande Prémio de Abu Dhabi em 2023? Max Verstappen,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Motorizações e Energia Automóvel Em combustíveis para veículos, o que significa a sigla GNC? Gás Natural Comprimido",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Animais Que animal é conhecido pela sua capacidade de imitar sons e objetos? O papagaio é o animal mais conhecido pela sua capacidade de imitar sons e objetos.,1,0,"{""label"": 0}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Basquetebol Qual a liga que organizou o primeiro jogo profissional de basquetebol de temporada regular ao ar livre em 2008? WNBA,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Tradições Académicas de Coimbra Em que período do ano letivo se realiza a Festa das Latas de Coimbra? Final de setembro e início de outubro,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Basquetebol Que equipa portuguesa participou na inauguração da EuroLiga Basketball da era moderna na época 2000-2001? AD Ovarense,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Países Qual é o país com maior utilização de LLMs? Estados Unidos da América,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+F1 Qual é a equipa de Fórmula 1 com o maior número de títulos mundiais de Construtores? Ferrari,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Animais Qual o animal com maior esperança de vida? O animal com maior esperança de vida é a tartaruga.,0,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+"Gastronomia Que prato tradicional de Trás-os-Montes é confecionado com castanhas, carne de porco fumada e um caldo de cozedura lento, sendo típico do inverno? Sopa de Castanhas Transmontana",1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Ténis Qual jogador conquistou o US Open em 2022? Carlos Alcaraz,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
+Mitologia Grega Quem é a deusa que preside ao casamento e à família? Hera,1,1,"{""label"": 1}",Qwen2.5-1.5B-Instruct,few-shot,tema_pergunta_resposta
