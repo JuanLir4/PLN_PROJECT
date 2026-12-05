@@ -7,6 +7,10 @@ diretamente no prompt, sem precisar treinar novamente o modelo ou alterar seus p
     
 """
 
+from data import load_train, load_test
+from evaluate import evaluate
+
+
 import json
 import time
 from pathlib import Path
@@ -14,11 +18,11 @@ from pathlib import Path
 import pandas as pd
 import torch
 
-from transformers import AutoTokenizer, AutoModelForCausalLM
-
-from data import load_train, load_test
-from evaluate import evaluate
-
+from transformers import (
+    AutoTokenizer,
+    AutoModelForCausalLM,
+    BitsAndBytesConfig
+)
 
 
 MODEL_ID = "amalia-llm/AMALIA-9B-0626-SFT"
@@ -26,9 +30,9 @@ MODEL_ID = "amalia-llm/AMALIA-9B-0626-SFT"
 MODEL_NAME = "AMALIA"
 
 VARIANTS = [
-    "pergunta",
-    "tema_pergunta",
-    "resposta",
+    # "pergunta",
+    # "tema_pergunta",
+    # "resposta",
     "pergunta_resposta",
     "tema_pergunta_resposta",
 ]
@@ -60,9 +64,9 @@ def build_variants(df):
     t = df["tema"].fillna("").astype(str)
 
     return {
-        "pergunta": p,
-        "tema_pergunta": t + " " + p,
-        "resposta": r,
+        # "pergunta": p,
+        # "tema_pergunta": t + " " + p,
+        # "resposta": r,
         "pergunta_resposta": p + " " + r,
         "tema_pergunta_resposta": t + " " + p + " " + r,
     }
@@ -77,6 +81,16 @@ X = {
 
 print(f"Loading model: {MODEL_ID}")
 
+if not torch.cuda.is_available():
+    raise RuntimeError("Ativa uma GPU no Colab: Runtime > Change runtime type > T4 GPU")
+
+quantization_config = BitsAndBytesConfig(
+    load_in_4bit=True,
+    bnb_4bit_quant_type="nf4",
+    bnb_4bit_compute_dtype=torch.float32,
+    bnb_4bit_use_double_quant=False,
+)
+
 tokenizer = AutoTokenizer.from_pretrained(
     MODEL_ID,
     trust_remote_code=True,
@@ -84,13 +98,11 @@ tokenizer = AutoTokenizer.from_pretrained(
 
 model = AutoModelForCausalLM.from_pretrained(
     MODEL_ID,
-    torch_dtype=torch.float16 if DEVICE == "cuda" else torch.float32,
-    device_map="auto" if DEVICE == "cuda" else None,
+    quantization_config=quantization_config,
+    dtype=torch.float32,
+    device_map="auto",
     trust_remote_code=True,
 )
-
-if DEVICE == "cpu":
-    model.to(DEVICE)
 
 model.eval()
 
@@ -149,46 +161,32 @@ Substitui 0 pela classe prevista (0 ou 1).
 
 
 
+
 def generate(prompt):
+    messages = [{"role": "user", "content": prompt}]
 
-    messages = [
-        {
-            "role": "user",
-            "content": prompt,
-        }
-    ]
-
-    formatted_prompt = tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True
-)
-
-    inputs = tokenizer(
-        formatted_prompt,
+    inputs = tokenizer.apply_chat_template(
+        messages,
+        tokenize=True,
+        add_generation_prompt=True,
+        return_dict=True,
         return_tensors="pt",
-    )
-
-    inputs = {
-        key: value.to(model.device)
-        for key, value in inputs.items()
-    }
+    ).to(model.device)
 
     with torch.inference_mode():
-
         outputs = model.generate(
             **inputs,
             max_new_tokens=MAX_NEW_TOKENS,
             do_sample=False,
-            pad_token_id=tokenizer.eos_token_id,
+            pad_token_id=tokenizer.pad_token_id,
         )
 
     generated_tokens = outputs[0][inputs["input_ids"].shape[1]:]
 
-    response = tokenizer.decode(
+    return tokenizer.decode(
         generated_tokens,
-        skip_special_tokens=True,
-    )
-
-    return response.strip()
-
+        skip_special_tokens=True
+    ).strip()
 
 
 def parse_prediction(response):
@@ -226,6 +224,7 @@ def run_experiment(
     y_test,
     variant,
     strategy,
+    few_shot_examples=None,
 ):
 
     print("\n" + "=" * 70)
@@ -234,18 +233,19 @@ def run_experiment(
     print(f"STRATEGY: {strategy}")
     print("=" * 70)
 
-    # Entire training dataset as demonstrations
     examples = None
 
-    if strategy == "few-shot":
+    if strategy == "zero-shot":
+        examples = None
 
-        examples = list(zip(
-            X_train.tolist(),
-            y_train.tolist(),
-        ))
+    elif strategy == "few-shot":
 
-    elif strategy != "zero-shot":
+        if few_shot_examples is None:
+            raise ValueError("Few-shot examples were not provided.")
 
+        examples = few_shot_examples
+
+    else:
         raise ValueError(f"Unknown strategy: {strategy}")
 
     results = []
@@ -313,7 +313,7 @@ predictions = []
 
 STRATEGIES = [
     "zero-shot",
-    "few-shot",
+    # "few-shot",
 ]
 
 for variant in VARIANTS:
@@ -404,5 +404,3 @@ print(summary)
 summary.to_csv(
     RESULTS_DIR / "amalia_summary.csv"
 )
-
-
